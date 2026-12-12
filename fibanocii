@@ -1,0 +1,22 @@
+class Solution {
+    public int fib(int n) {
+    int total = 0;
+    //here i return if 1 so 1
+    if(n == 1)
+    {
+        return 1;
+    }
+    int count = 1;
+    int no1 = 0;
+    int no2 = 1;
+    while(count < n)
+    {
+        total = no1 + no2;
+        //here i calculate
+        no1 = no2;//here i add first no
+        no2 = total;//here i add total no
+        count++;
+    }
+    return total;
+    }
+}
